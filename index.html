@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deskora — JavaScript Tools &amp; WordPress Themes</title>
+<meta name="description" content="Deskora builds JavaScript tools, WordPress themes and desktop apps: the Funny Mascot Greeter JS plugin, the Alefy and My Store WooCommerce themes, and Clinic, HR and Center Pro desktop programs.">
+<style>
+  :root { --orange:#f97316; --navy:#0f1e3d; --ink:#1f2937; --muted:#6b7280; --bg:#fff7ed; --card:#ffffff; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  a { color:var(--orange); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  header { background:var(--navy); color:#fff; padding:14px 20px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; position:sticky; top:0; z-index:10; }
+  header .logo { font-size:1.4rem; font-weight:800; letter-spacing:.5px; }
+  header .logo span { color:var(--orange); }
+  nav a { color:#e5e7eb; margin-left:18px; font-weight:600; }
+  nav a:hover { color:var(--orange); text-decoration:none; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  .hero { text-align:center; padding:64px 20px 40px; }
+  .hero h1 { font-size:2.6rem; color:var(--navy); line-height:1.2; }
+  .hero h1 span { color:var(--orange); }
+  .hero p { color:var(--muted); max-width:640px; margin:14px auto 0; font-size:1.1rem; }
+  .btns { margin-top:26px; display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+  .btn { display:inline-block; background:var(--orange); color:#fff; font-weight:700; padding:12px 22px; border-radius:999px; }
+  .btn:hover { text-decoration:none; opacity:.92; }
+  .btn.ghost { background:transparent; color:var(--navy); border:2px solid var(--navy); }
+  .demo { background:var(--navy); color:#fff; border-radius:18px; padding:28px 22px; margin:30px auto; text-align:center; position:relative; overflow:hidden; }
+  .demo h2 { font-size:1.4rem; }
+  .demo p { color:#cbd5e1; margin-top:6px; }
+  #mascot { font-size:56px; position:absolute; left:50%; top:120px; transform:translate(-50%,0); transition:left .35s ease, top .35s ease; cursor:pointer; user-select:none; }
+  #bubble { display:inline-block; background:#fff; color:var(--navy); border-radius:16px; padding:8px 14px; font-weight:700; margin-top:90px; min-height:40px; }
+  section { padding:34px 0; }
+  h2.sec { color:var(--navy); font-size:1.6rem; margin-bottom:6px; }
+  .sub { color:var(--muted); margin-bottom:20px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid #fde68a; border-radius:16px; padding:20px; }
+  .card h3 { color:var(--navy); font-size:1.15rem; }
+  .card p { color:var(--muted); margin-top:6px; font-size:.98rem; }
+  .card .tag { display:inline-block; background:#ffedd5; color:#9a3412; font-size:.8rem; font-weight:700; padding:3px 10px; border-radius:999px; margin-bottom:10px; }
+  .links { display:flex; gap:12px; flex-wrap:wrap; }
+  .links a { background:#fff; border:1px solid #fde68a; border-radius:999px; padding:9px 16px; font-weight:700; color:var(--navy); }
+  .links a:hover { border-color:var(--orange); color:var(--orange); text-decoration:none; }
+  footer { text-align:center; color:var(--muted); padding:26px 20px 40px; font-size:.92rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Deskora<span>.</span></div>
+  <nav>
+    <a href="#products">Products</a>
+    <a href="https://deskora.site.je" target="_blank" rel="noopener">Store</a>
+    <a href="https://deskorasoft.gumroad.com" target="_blank" rel="noopener">Gumroad</a>
+    <a href="https://github.com/deskorasoft" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <h1>JavaScript tools, <span>WordPress themes</span> &amp; desktop apps.</h1>
+    <p>Deskora builds playful, practical software: a JavaScript mascot greeter that walks around your website, WooCommerce themes, and desktop programs for clinics, HR and education centres.</p>
+    <div class="btns">
+      <a class="btn" href="https://deskora.site.je" target="_blank" rel="noopener">Visit the Store</a>
+      <a class="btn ghost" href="https://deskorasoft.gumroad.com" target="_blank" rel="noopener">See on Gumroad</a>
+    </div>
+  </div>
+
+  <div class="demo" id="demoBox">
+    <h2>Meet the Mascot — a tiny JavaScript demo</h2>
+    <p>Move your mouse (or tap) inside this box. The mascot follows you, just like the real Funny Mascot Greeter plugin does on a website.</p>
+    <div id="mascot" title="Hi!">🐶</div>
+    <div id="bubble">Hi! I am the Deskora mascot. 👋</div>
+  </div>
+
+  <section id="products">
+    <h2 class="sec">Products</h2>
+    <p class="sub">Built with JavaScript, PHP and WordPress — made to be used, not just admired.</p>
+    <div class="grid">
+      <div class="card">
+        <span class="tag">JavaScript plugin</span>
+        <h3>Funny Mascot Greeter</h3>
+        <p>A JavaScript mascot that roams your WordPress site, greets visitors with speech bubbles, answers questions and makes the site feel alive. Random characters, custom lines, AI chat.</p>
+      </div>
+      <div class="card">
+        <span class="tag">WooCommerce theme</span>
+        <h3>Alefy</h3>
+        <p>A pet-store WooCommerce theme with a roaming cat mascot, playful JavaScript interactions, demo import and full Arabic/English support.</p>
+      </div>
+      <div class="card">
+        <span class="tag">WooCommerce theme</span>
+        <h3>My Store</h3>
+        <p>A clean, fast WooCommerce theme for selling software and digital products, with demo import, order bump and built-in upsells.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Desktop programs</span>
+        <h3>Clinic, HR &amp; Center Pro</h3>
+        <p>Desktop management programs for clinics, HR and education centres — barcode check-in, student wallets, financial reports and more.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">Find Deskora</h2>
+    <p class="sub">Store, Gumroad, socials and contact — everything in one place.</p>
+    <div class="links">
+      <a href="https://deskora.site.je" target="_blank" rel="noopener">🛍️ Store — deskora.site.je</a>
+      <a href="https://deskorasoft.gumroad.com" target="_blank" rel="noopener">💳 Gumroad</a>
+      <a href="https://www.facebook.com/deskorasoftware" target="_blank" rel="noopener">📘 Facebook</a>
+      <a href="https://www.youtube.com/@DeskoraSoftware" target="_blank" rel="noopener">▶️ YouTube</a>
+      <a href="mailto:deskora.software@gmail.com">✉️ Email</a>
+    </div>
+  </section>
+</div>
+
+<footer>© Deskora — deskora.js.org · Built with JavaScript.</footer>
+
+<script>
+(function () {
+  var box = document.getElementById('demoBox');
+  var mascot = document.getElementById('mascot');
+  var bubble = document.getElementById('bubble');
+  var lines = [
+    'Hi! I am the Deskora mascot. 👋',
+    'I follow your mouse. Try me! 🐶',
+    'Check out the Funny Mascot Greeter plugin. ✨',
+    'JavaScript makes websites feel alive. ⚡',
+    'Visit the store: deskora.site.je 🛍️'
+  ];
+  var i = 0;
+  function move(x, y) {
+    var r = box.getBoundingClientRect();
+    var nx = Math.max(30, Math.min(r.width - 30, x - r.left));
+    var ny = Math.max(96, Math.min(r.height - 30, y - r.top));
+    mascot.style.left = nx + 'px';
+    mascot.style.top = ny + 'px';
+  }
+  box.addEventListener('mousemove', function (e) { move(e.clientX, e.clientY); });
+  box.addEventListener('touchmove', function (e) {
+    var t = e.touches[0];
+    move(t.clientX, t.clientY);
+  }, { passive: true });
+  mascot.addEventListener('click', function () {
+    i = (i + 1) % lines.length;
+    bubble.textContent = lines[i];
+  });
+})();
+</script>
+</body>
+</html>
